@@ -1,0 +1,14 @@
+# Program to add two numbers
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+sum = num1 + num2
+
+print("The sum is:", sum)
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Niranjani-2005/Niranjani.git
+git push -u origin main
